@@ -1,36 +1,52 @@
 ## Palette Functions
 
-### palette($name, $default: null)
+### palette
 get color from scss-palette
-* parameters
-  * string $name : color name
-  * color $default : fallback color
-* return
+* Syntax
+```scss
+$color: palette($name, $default: null);
+```
+* Parameters
+  * $name: string, color name
+  * $default: color, fallback color
+* Return
   * color
 
-### paletteMix($name1, $name2, $weight: 50%)
+### paletteMix
 mix two palette colors
-* parameters
-  * string $name1
-  * string $name2
-  * number $weight: $name1 <- 0 ~ 100% -> $name2
-* return
+* Syntax
+```scss
+$color: paletteMix($name1, $name2, $weight: 50%);
+```
+* Parameters
+  * $name1: string
+  * $name2: string
+  * $weight: number, $name1 <- 0 ~ 100% -> $name2
+* Return
   * color
 
 ## Color Functions
 
-### colorLightness($color)
+### colorLightness
 custom lightness() function, see [color-contrast](https://www.w3.org/TR/AERT#color-contrast)
-* parameter
-  * color $color
-* return
-  * number 0~255
+* Syntax
+```scss
+$number: colorLightness($color);
+```
+* Parameter
+  * $color: color
+* Return
+  * number, 0~255
 
-### getContrast($color, $dark: #000, $light: #FFF)
+### getContrast
 get contrast color
-* parameters
-  * color $color
-  * color $dark : return this color if contrast color is dark.
-  * color $light : return this color if contrast color is light.
-* return
-  * color $dark | $light
+* Syntax
+```scss
+$color: getContrast($color, $dark: #000, $light: #fff);
+```
+* Parameters
+  * $color: color 
+  * $dark: color, return this color if contrast color is dark.
+  * $light: color, return this color if contrast color is light.
+* Return
+  * color, $dark|$light
