@@ -11,11 +11,11 @@ $color: palette($name, $default: null);
   * $default: color, fallback color
 * Return: color
 
-### paletteMix
+### palette-mix
 mix two palette colors
 * Syntax
 ```scss
-$color: paletteMix($name1, $name2, $weight: 50%);
+$color: palette-mix($name1, $name2, $weight: 50%);
 ```
 * Parameters
   * $name1: string
@@ -25,21 +25,21 @@ $color: paletteMix($name1, $name2, $weight: 50%);
 
 ## Color Functions
 
-### colorLightness
+### color-lightness
 custom lightness() function, see [color-contrast](https://www.w3.org/TR/AERT#color-contrast)
 * Syntax
 ```scss
-$number: colorLightness($color);
+$number: color-lightness($color);
 ```
 * Parameter
   * $color: color
 * Return: number, 0~255
 
-### getContrast
+### get-contrast-color
 get contrast color
 * Syntax
 ```scss
-$color: getContrast($color, $dark: #000, $light: #fff);
+$color: get-contrast-color($color, $dark: #000, $light: #fff);
 ```
 * Parameters
   * $color: color 
@@ -47,11 +47,11 @@ $color: getContrast($color, $dark: #000, $light: #fff);
   * $light: color, return this color if contrast color is light.
 * Return: color, $dark|$light
 
-### rgbaToRgb
+### rgba-to-rgb
 Convert RGBA color to RGB color
 * Syntax
 ```scss
-$color: rgbaToRgb($rgba, $base: #fff);
+$color: rgba-to-rgb($rgba, $base: #fff);
 ```
 * Parameters
   * $rgba: color, RGBA color.
@@ -59,11 +59,11 @@ $color: rgbaToRgb($rgba, $base: #fff);
 * Return: color, RGB color.
 
 ## Helper Functions
-### stripUnit
+### strip-unit
 Remove the unit of a length.
 * Syntax
 ```scss
-$number: stripUnit($number);
+$number: strip-unit($number);
 ```
 * Parameter
   * $number: number, Number to remove unit from.
